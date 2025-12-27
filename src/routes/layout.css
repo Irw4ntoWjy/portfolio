@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+html,
+body {
+	background: #061222;
+	margin: 0;
+	padding: 0;
+	height: 100%;
+	opacity: 100%;
+}
+
+html {
+	background: radial-gradient(ellipse at center, #0c162d 0%, #000000 100%);
+}
