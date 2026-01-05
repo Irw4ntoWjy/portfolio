@@ -25,15 +25,23 @@
 	<SplashScreen onLoadComplete={handleComplete} />
 {/if}
 
-<main>
-	{@render children()}
-</main>
+<div class="app-content">
+	<main>
+		{@render children()}
+	</main>
+</div>
 
 <style>
-	main {
+	.app-content {
 		position: relative;
-		min-height: 100vh;
 		z-index: 10;
+		width: 100%;
+		min-height: 100vh;
+		display: flex;
+		flex-direction: column;
+	}
+
+	main {
 		pointer-events: none;
 	}
 
