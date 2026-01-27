@@ -39,6 +39,7 @@
 		min-height: 100vh;
 		display: flex;
 		flex-direction: column;
+		padding-inline: 6rem;
 	}
 
 	main {
